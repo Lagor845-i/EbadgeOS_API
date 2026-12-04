@@ -1,0 +1,7 @@
+version: "1.0.0"
+description: "Allows you to make applications that can run on EBadgeOS for the BYUI Ebadge"
+url: "https://github.com/Lagor845-i/EbadgeOS_API"
+
+dependencies:
+  idf:
+    version: ">=5.0"
