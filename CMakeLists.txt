@@ -5,7 +5,7 @@ cmake_minimum_required(VERSION 3.22)
 idf_component_register  (SRCS 
                             "src/core_queues.cpp"
                             "src/os.cpp"
-                            "src/entry.cpp"
+                            "src/main.cpp"
                         INCLUDE_DIRS "include"
                         REQUIRES
                             freertos

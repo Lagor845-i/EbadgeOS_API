@@ -8,6 +8,14 @@ bool OS::get_running() {
     return running;
 }
 
+void OS::set_time_between_loops(int ms) {
+    time_between_loops = ms;
+}
+
+int OS::get_time_between_loops() {
+    return time_between_loops;
+}
+
 void OS::debug(std::string text) {
     queuePacket* packet = new queuePacket();
     std::string* temp = new std::string(text);

@@ -14,9 +14,13 @@ OS* os = nullptr;
 extern "C" void app_main(int argc,char** argv) {
   Core* os_functions = static_cast<Core*>(os_api);
   os = new OS(os_functions);
+  bool first = true;
   setup(os);
-  while(os->running) {
-    loop(os)
+  while(os->get_running()) {
+    if (!first) {
+      vTaskDelay(pdMS_TO_TICKS(os->get_time_between_loops()));
+    } else {first = false;}
+    loop(os);
   }
   delete os;
   return;
