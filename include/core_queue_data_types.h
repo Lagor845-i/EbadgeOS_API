@@ -21,7 +21,6 @@ struct downloadRequest {
     std::string download_location;
 };
 
-
 //Audio
 
 struct SoundByte {

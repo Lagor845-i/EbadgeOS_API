@@ -41,6 +41,7 @@
 #define Draw_JPG 13
 
 #define Display_Notification 25
+#define Display_Error 26
 
 //Input Operations
 
