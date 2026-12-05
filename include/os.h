@@ -6,6 +6,7 @@ class OS {
         bool get_running();
         void set_time_between_loops(int ms);
         int get_time_between_loops();
+        void delay(int ms);
 
         //Debug
 
@@ -23,6 +24,6 @@ class OS {
     private:
         Core* _system_core;
         bool running = true;
-        int time_between_loops = 1
+        int time_between_loops = 1;
 
 };

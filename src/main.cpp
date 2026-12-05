@@ -18,7 +18,7 @@ extern "C" void app_main(int argc,char** argv) {
   setup(os);
   while(os->get_running()) {
     if (!first) {
-      vTaskDelay(pdMS_TO_TICKS(os->get_time_between_loops()));
+      os->delay();
     } else {first = false;}
     loop(os);
   }

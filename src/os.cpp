@@ -16,6 +16,10 @@ int OS::get_time_between_loops() {
     return time_between_loops;
 }
 
+void OS::delay(int ms) {
+    _system_core->functions.sleep(ms)
+}
+
 void OS::debug(std::string text) {
     queuePacket* packet = new queuePacket();
     std::string* temp = new std::string(text);
