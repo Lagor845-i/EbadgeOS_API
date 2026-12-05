@@ -3,7 +3,7 @@
 class OS {
     public:
         OS(Core* system_core);
-        void start_app();
+        bool get_running();
 
         //Debug
 
@@ -15,11 +15,11 @@ class OS {
 
         //Application managment functions
 
-        void OS::switch_app(std::string app_loc);
-        void OS::exit();
+        void switch_app(std::string app_loc);
+        void exit();
 
     private:
         Core* _system_core;
-        bool running;
+        bool running = true;
 
-}
+};

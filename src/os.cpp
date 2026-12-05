@@ -1,13 +1,11 @@
 #include "os.h"
 
-void setup();
-void loop();
 
-void OS::start_app() {
-    setup();
-    while (running) {
-        loop();
-    }
+
+OS::OS(Core* system_core):_system_core(system_core) {}
+
+bool OS::get_running() {
+    return running;
 }
 
 void OS::debug(std::string text) {
