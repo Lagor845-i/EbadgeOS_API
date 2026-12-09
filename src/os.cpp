@@ -1,7 +1,5 @@
 #include "os.h"
 
-
-
 OS::OS(Core* system_core):_system_core(system_core) {}
 
 bool OS::get_running() {
@@ -17,12 +15,12 @@ int OS::get_time_between_loops() {
 }
 
 void OS::delay(int ms) {
-    _system_core->functions.sleep(ms)
+    _system_core->functions.sleep(ms);
 }
 
-void OS::debug(std::string text) {
+void OS::debug(string text) {
     queuePacket* packet = new queuePacket();
-    std::string* temp = new std::string(text);
+    string* temp = new string(text);
     packet->operation = Print_App_Debug;
     packet->data = temp;
     xQueueSend(_system_core->queues.debug_manager,&packet,0);
@@ -33,9 +31,9 @@ void OS::debug(std::string text) {
 /*
 Covers the entire screen with an error message.
 */
-void OS::display_error(std::string text) {
+void OS::display_error(string text) {
     queuePacket* packet = new queuePacket();
-    std::string* temp = new std::string(text);
+    string* temp = new string(text);
     packet->operation = Display_Error;
     packet->data = temp;
     xQueueSend(_system_core->queues.display_manager,&packet,0);
@@ -48,9 +46,9 @@ Exits current app and starts a chosen one.
 Needs to be put at the end of the loop function.
 Changes [running] to false.
 */
-void OS::switch_app(std::string app_loc) {
+void OS::switch_app(string app_loc) {
     queuePacket* packet = new queuePacket();
-    std::string* temp = new std::string(app_loc);
+    string* temp = new string(app_loc);
     packet->operation = BOOT_APP_FILE;
     packet->data = temp;
     xQueueSend(_system_core->queues.application_manager,&packet,0);
@@ -64,7 +62,7 @@ Changes [running] to false.
 */
 void OS::exit() {
     queuePacket* packet = new queuePacket();
-    std::string* temp = new std::string(BOOT_MENU);
+    string* temp = new string(BOOT_MENU);
     packet->operation = BOOT_APP_FILE;
     packet->data = temp;
     xQueueSend(_system_core->queues.application_manager,&packet,0);

@@ -3,6 +3,7 @@
 #include "core_queue_data_types.h"
 #include "config.h"
 
+#include <os_string.h>
 #include <freertos/FreeRTOS.h>
 #include <freertos/queue.h>
 
@@ -113,4 +114,4 @@ struct systemQueues {
     QueueHandle_t wifi_manager = xQueueCreate(QUEUESIZEWIFI,sizeof(queuePacket*));
 };
 
-void systemDebug(std::string text,QueueHandle_t debug_queue);
+void systemDebug(string text,QueueHandle_t debug_queue);

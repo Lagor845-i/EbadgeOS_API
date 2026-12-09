@@ -18,7 +18,7 @@ extern "C" void app_main(int argc,char** argv) {
   setup(os);
   while(os->get_running()) {
     if (!first) {
-      os->delay();
+      os->delay(os->get_time_between_loops());
     } else {first = false;}
     loop(os);
   }

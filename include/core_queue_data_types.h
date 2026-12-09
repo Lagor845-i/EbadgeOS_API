@@ -1,24 +1,24 @@
 #pragma once
 
-#include <string>
+#include <os_string.h>
 #include <cstdint>
 
 //Wifi
 
 struct SSIDS {
-    std::string* ssids[10];
+    string* ssids[10];
     int amount;
 };
 
 struct packet {
-    std::string Ip_address = "";
+    string Ip_address = "";
     int port;
     std::string data = "";
 };
 
 struct downloadRequest {
-    std::string link;
-    std::string download_location;
+    string link;
+    string download_location;
 };
 
 //Audio
@@ -31,14 +31,14 @@ struct SoundByte {
 //File System
 
 struct queueFile {
-    std::string file_name;
+    string file_name;
     uint8_t* data;
 };
 
 //Display
 
 struct draw_string {
-    std::string text;
+    string text;
     uint16_t color;
     int x;
     int y;

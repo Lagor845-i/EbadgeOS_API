@@ -1,9 +1,9 @@
 #pragma once
 
-#define INTERNAL_STORAGE std::string("local:")
-#define EXTERNAL_STORAGE std::string("SD:")
-#define APP_FOLDER std::string("/apps/")
-#define BOOT_MENU INTERNAL_STORAGE + APP_FOLDER + std::string("Menu.app")
+#define INTERNAL_STORAGE string("local:")
+#define EXTERNAL_STORAGE string("SD:")
+#define APP_FOLDER string("/apps/")
+#define BOOT_MENU INTERNAL_STORAGE + APP_FOLDER + string("Menu.app")
 
 #define QUEUESIZEAPPLICATION 10
 #define QUEUESIZEAUDIO 10

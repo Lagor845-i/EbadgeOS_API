@@ -1,5 +1,6 @@
 #include <core.h>
 
+
 class OS {
     public:
         OS(Core* system_core);
@@ -10,15 +11,15 @@ class OS {
 
         //Debug
 
-        void debug(std::string text);
+        void debug(string text);
 
         //Display functions
 
-        void display_error(std::string text);
+        void display_error(string text);
 
         //Application managment functions
 
-        void switch_app(std::string app_loc);
+        void switch_app(string app_loc);
         void exit();
 
     private:
