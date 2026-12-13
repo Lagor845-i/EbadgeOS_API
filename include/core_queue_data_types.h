@@ -13,7 +13,7 @@ struct SSIDS {
 struct packet {
     string Ip_address = "";
     int port;
-    std::string data = "";
+    string data = "";
 };
 
 struct downloadRequest {
