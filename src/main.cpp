@@ -2,8 +2,8 @@
 
 extern "C" void* os_api;
 
-void setup() __attribute__((weak));
-void loop() __attribute__((weak));
+void setup(OS* os) __attribute__((weak));
+void loop(OS* os) __attribute__((weak));
 
 void setup(OS* os) {}
 
